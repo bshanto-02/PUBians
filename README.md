@@ -1,4 +1,7 @@
 # PUBians
+
+Only for PUB students.
+
 Student academic resource management system (Next.js, TypeScript, Supabase).
 
 ## Setup
