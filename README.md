@@ -7,7 +7,7 @@ Student academic resource management system (Next.js, TypeScript, Supabase).
 ## Setup
 1. Create a Supabase project and run `supabase/schema.sql` in the SQL editor.
 2. Copy `.env.example` to `.env.local`; add the project URL and anon (publishable) key. Never add the service-role key.
-3. In Authentication > URL Configuration set the site URL to http://localhost:3000.
+3. In Authentication > URL Configuration set the site URL to (https://bshanto-02.github.io/PUBians/)
 4. `npm install`, then `npm run dev`.
 5. Register, then make yourself admin in the SQL editor:
    `update profiles set role='admin' where id=(select id from auth.users where email='bshanto567@gmail.com');`
