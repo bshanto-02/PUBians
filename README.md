@@ -10,7 +10,7 @@ Student academic resource management system (Next.js, TypeScript, Supabase).
 3. In Authentication > URL Configuration set the site URL to http://localhost:3000.
 4. `npm install`, then `npm run dev`.
 5. Register, then make yourself admin in the SQL editor:
-   `update profiles set role='admin' where id=(select id from auth.users where email='YOUR_EMAIL');`
+   `update profiles set role='admin' where id=(select id from auth.users where email='bshanto567@gmail.com');`
 
 ## ER diagram
 ```mermaid
