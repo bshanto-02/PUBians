@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f3f6f5;color:#14272b}
+header{background:#0f4c5c;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+main{max-width:960px;margin:auto;padding:20px}
+section{background:#fff;border:1px solid #d5e0de;border-radius:8px;padding:16px;margin-bottom:16px}
+form,.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input,select,textarea,button{font:inherit;padding:8px 10px;border:1px solid #b7c8c5;border-radius:6px;max-width:100%}
+input,select,textarea{flex:1 1 180px}button{background:#0f4c5c;color:#fff;cursor:pointer}
+li{margin-bottom:12px}.msg{background:#fff4c2;padding:10px;border-radius:6px}
+body{background:#eef4f3}header{border-bottom:5px solid #f2a900}header b{font-size:1.4rem}
+.hero{padding:24px 0}.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.15;max-width:18ch;margin:0 0 10px;color:#0f4c5c}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:16px;border-bottom:1px solid #c3d4d1}
+nav a{padding:8px 14px;text-decoration:none;color:#14272b;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:#f2a900;font-weight:700}
+a{color:#0f4c5c}section ul{list-style:none;padding:0}section li{padding:10px 0;border-bottom:1px solid #e1eae8}
+button.danger{background:#a12a2a;border-color:#a12a2a}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+header button{border-color:#fff}
